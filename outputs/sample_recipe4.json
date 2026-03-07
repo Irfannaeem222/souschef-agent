@@ -1,0 +1,137 @@
+{
+    "recipe": "sample_recipe4",
+    "ingredients": [
+        {
+            "ingredient": "chicken breasts",
+            "amount": 2,
+            "unit": "cooked"
+        },
+        {
+            "ingredient": "cucumber",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "tomato",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "lettuce",
+            "amount": 50,
+            "unit": "g"
+        },
+        {
+            "ingredient": "olive oil",
+            "amount": 2,
+            "unit": "tablespoons"
+        },
+        {
+            "ingredient": "lemon juice",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "salt",
+            "amount": 0,
+            "unit": ""
+        },
+        {
+            "ingredient": "pepper",
+            "amount": 0,
+            "unit": ""
+        }
+    ],
+    "tools": [
+        "knife",
+        "cutting board",
+        "large bowl",
+        "small bowl"
+    ],
+    "steps": [
+        {
+            "display_name": "Cut Chicken",
+            "action": "Cut",
+            "instruction": "Cut the chicken into small pieces, about 1 inch in size",
+            "duration": 30
+        },
+        {
+            "display_name": "Slice Cucumber",
+            "action": "Slice",
+            "instruction": "Slice the cucumber into thin rounds, about 1/4 inch thick",
+            "duration": 15
+        },
+        {
+            "display_name": "Slice Tomato",
+            "action": "Slice",
+            "instruction": "Slice the tomato into wedges, about 1/2 inch thick",
+            "duration": 15
+        },
+        {
+            "display_name": "Prepare Dressing",
+            "action": "Mix",
+            "instruction": "In a small bowl, mix 2 tablespoons of olive oil",
+            "duration": 5
+        },
+        {
+            "display_name": "Add Lemon Juice",
+            "action": "Add",
+            "instruction": "Add 1 tablespoon of lemon juice to the olive oil",
+            "duration": 5
+        },
+        {
+            "display_name": "Add Salt and Pepper",
+            "action": "Add",
+            "instruction": "Add 1/2 teaspoon of salt and 1/4 teaspoon of pepper to the dressing",
+            "duration": 5
+        },
+        {
+            "display_name": "Mix Dressing",
+            "action": "Mix",
+            "instruction": "Mix the dressing well until all ingredients are fully incorporated",
+            "duration": 10
+        },
+        {
+            "display_name": "Place Lettuce",
+            "action": "Place",
+            "instruction": "Place 4 cups of lettuce in a large bowl",
+            "duration": 10
+        },
+        {
+            "display_name": "Add Chicken",
+            "action": "Add",
+            "instruction": "Add the cut chicken to the bowl",
+            "duration": 10
+        },
+        {
+            "display_name": "Add Cucumber",
+            "action": "Add",
+            "instruction": "Add the sliced cucumber to the bowl",
+            "duration": 5
+        },
+        {
+            "display_name": "Add Tomato",
+            "action": "Add",
+            "instruction": "Add the sliced tomato to the bowl",
+            "duration": 5
+        },
+        {
+            "display_name": "Pour Dressing",
+            "action": "Pour",
+            "instruction": "Pour the prepared dressing over the salad",
+            "duration": 10
+        },
+        {
+            "display_name": "Toss Salad",
+            "action": "Toss",
+            "instruction": "Toss the salad gently to coat all ingredients with the dressing",
+            "duration": 15
+        },
+        {
+            "display_name": "Serve",
+            "action": "Serve",
+            "instruction": "Serve the salad immediately",
+            "duration": 10
+        }
+    ]
+}

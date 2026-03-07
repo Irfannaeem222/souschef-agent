@@ -1,0 +1,128 @@
+{
+    "recipe": "sample_recipe2",
+    "ingredients": [
+        {
+            "ingredient": "tomatoes",
+            "amount": 500,
+            "unit": "g"
+        },
+        {
+            "ingredient": "onion",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "garlic",
+            "amount": 1,
+            "unit": "clove"
+        },
+        {
+            "ingredient": "vegetable broth",
+            "amount": 500,
+            "unit": "ml"
+        },
+        {
+            "ingredient": "olive oil",
+            "amount": 2,
+            "unit": "tablespoons"
+        },
+        {
+            "ingredient": "salt",
+            "amount": 0,
+            "unit": ""
+        },
+        {
+            "ingredient": "pepper",
+            "amount": 0,
+            "unit": ""
+        }
+    ],
+    "tools": [
+        "knife",
+        "cutting board",
+        "pot",
+        "stove",
+        "spoon",
+        "blender"
+    ],
+    "steps": [
+        {
+            "display_name": "Chop Onion",
+            "action": "chop",
+            "instruction": "Chop the onion into small pieces",
+            "duration": 30
+        },
+        {
+            "display_name": "Chop Garlic",
+            "action": "chop",
+            "instruction": "Chop the garlic into small pieces",
+            "duration": 15
+        },
+        {
+            "display_name": "Heat Olive Oil",
+            "action": "heat",
+            "instruction": "Heat olive oil in a pot over medium heat",
+            "duration": 30
+        },
+        {
+            "display_name": "Cook Onion",
+            "action": "cook",
+            "instruction": "Cook the onion for 3 minutes until soft",
+            "duration": 180
+        },
+        {
+            "display_name": "Add Garlic",
+            "action": "add",
+            "instruction": "Add chopped garlic to the pot",
+            "duration": 10
+        },
+        {
+            "display_name": "Cook Garlic",
+            "action": "cook",
+            "instruction": "Cook the garlic for 1 minute",
+            "duration": 60
+        },
+        {
+            "display_name": "Add Tomatoes",
+            "action": "add",
+            "instruction": "Add chopped tomatoes to the pot",
+            "duration": 15
+        },
+        {
+            "display_name": "Add Vegetable Broth",
+            "action": "add",
+            "instruction": "Add vegetable broth to the pot",
+            "duration": 15
+        },
+        {
+            "display_name": "Bring to Boil",
+            "action": "bring to boil",
+            "instruction": "Bring the soup to a boil",
+            "duration": 120
+        },
+        {
+            "display_name": "Simmer Soup",
+            "action": "simmer",
+            "instruction": "Simmer the soup for 15 minutes",
+            "duration": 900
+        },
+        {
+            "display_name": "Blend Soup",
+            "action": "blend",
+            "instruction": "Blend the soup until smooth",
+            "duration": 60
+        },
+        {
+            "display_name": "Season with Salt",
+            "action": "season",
+            "instruction": "Season the soup with salt",
+            "duration": 10
+        },
+        {
+            "display_name": "Season with Pepper",
+            "action": "season",
+            "instruction": "Season the soup with pepper",
+            "duration": 10
+        }
+    ]
+}

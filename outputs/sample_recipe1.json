@@ -122,7 +122,7 @@
         {
             "display_name": "Stir Soy Sauce",
             "action": "stir",
-            "instruction": "Stir well to combine soy sauce",
+            "instruction": "Stir well to combine",
             "duration": 20
         },
         {

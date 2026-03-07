@@ -1,0 +1,115 @@
+{
+    "recipe": "sample_recipe8",
+    "ingredients": [
+        {
+            "ingredient": "salmon fillets",
+            "amount": 2,
+            "unit": "fillets"
+        },
+        {
+            "ingredient": "olive oil",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "lemon",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "garlic",
+            "amount": 2,
+            "unit": "cloves"
+        },
+        {
+            "ingredient": "salt",
+            "amount": 0,
+            "unit": ""
+        },
+        {
+            "ingredient": "pepper",
+            "amount": 0,
+            "unit": ""
+        }
+    ],
+    "tools": [
+        "baking tray",
+        "oven",
+        "knife",
+        "cutting board"
+    ],
+    "steps": [
+        {
+            "display_name": "Preheat Oven",
+            "action": "preheating",
+            "instruction": "Preheat the oven to 200\u00b0C",
+            "duration": 30
+        },
+        {
+            "display_name": "Prepare Salmon Fillets",
+            "action": "preparing",
+            "instruction": "Rinse the salmon fillets under cold water, pat them dry with paper towels, and remove any bones or skin if necessary",
+            "duration": 30
+        },
+        {
+            "display_name": "Prepare Baking Tray",
+            "action": "preparing",
+            "instruction": "Line a baking tray with parchment paper or aluminum foil to prevent sticking and make cleanup easier",
+            "duration": 15
+        },
+        {
+            "display_name": "Place Salmon on Baking Tray",
+            "action": "placing",
+            "instruction": "Place the prepared salmon fillets on the lined baking tray",
+            "duration": 15
+        },
+        {
+            "display_name": "Drizzle Olive Oil",
+            "action": "drizzling",
+            "instruction": "Drizzle olive oil over the salmon fillets",
+            "duration": 10
+        },
+        {
+            "display_name": "Chop Garlic",
+            "action": "chopping",
+            "instruction": "Peel the garlic cloves and chop them into small pieces using a knife or garlic press",
+            "duration": 15
+        },
+        {
+            "display_name": "Add Garlic",
+            "action": "adding",
+            "instruction": "Add the chopped garlic on top of the salmon fillets",
+            "duration": 10
+        },
+        {
+            "display_name": "Slice Lemon",
+            "action": "slicing",
+            "instruction": "Cut the lemon in half and slice it into thin pieces using a sharp knife",
+            "duration": 15
+        },
+        {
+            "display_name": "Add Lemon Slice",
+            "action": "placing",
+            "instruction": "Place a slice of lemon on top of each salmon fillet",
+            "duration": 10
+        },
+        {
+            "display_name": "Season with Salt and Pepper",
+            "action": "seasoning",
+            "instruction": "Sprinkle salt and pepper over the salmon fillets to taste",
+            "duration": 10
+        },
+        {
+            "display_name": "Bake Salmon",
+            "action": "baking",
+            "instruction": "Bake the salmon in the preheated oven for 12-15 minutes, or until it reaches an internal temperature of 63\u00b0C to 65\u00b0C and flakes easily with a fork",
+            "duration": 840
+        },
+        {
+            "display_name": "Serve",
+            "action": "serving",
+            "instruction": "Remove the salmon from the oven and serve immediately",
+            "duration": 15
+        }
+    ]
+}

@@ -1,0 +1,121 @@
+{
+    "recipe": "sample_recipe9",
+    "ingredients": [
+        {
+            "ingredient": "eggs",
+            "amount": 3,
+            "unit": "units"
+        },
+        {
+            "ingredient": "milk",
+            "amount": 2,
+            "unit": "tablespoons"
+        },
+        {
+            "ingredient": "butter",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "salt",
+            "amount": 0,
+            "unit": ""
+        },
+        {
+            "ingredient": "pepper",
+            "amount": 0,
+            "unit": ""
+        },
+        {
+            "ingredient": "cheese",
+            "amount": 30,
+            "unit": "g"
+        },
+        {
+            "ingredient": "parsley",
+            "amount": 1,
+            "unit": "tablespoon"
+        }
+    ],
+    "tools": [
+        "bowl",
+        "whisk",
+        "non-stick pan",
+        "spatula",
+        "plate"
+    ],
+    "steps": [
+        {
+            "display_name": "Crack Eggs",
+            "action": "crack",
+            "instruction": "Crack 3 eggs into a bowl",
+            "duration": 10
+        },
+        {
+            "display_name": "Add Milk",
+            "action": "add",
+            "instruction": "Add 2 tablespoons of milk to the bowl",
+            "duration": 5
+        },
+        {
+            "display_name": "Add Salt and Pepper",
+            "action": "add",
+            "instruction": "Add salt and pepper to the bowl",
+            "duration": 5
+        },
+        {
+            "display_name": "Whisk Mixture",
+            "action": "whisk",
+            "instruction": "Whisk the mixture until well combined",
+            "duration": 15
+        },
+        {
+            "display_name": "Heat Butter",
+            "action": "heat",
+            "instruction": "Heat 1 tablespoon of butter in a non-stick pan over medium heat",
+            "duration": 30
+        },
+        {
+            "display_name": "Pour Egg Mixture",
+            "action": "pour",
+            "instruction": "Pour the egg mixture into the pan",
+            "duration": 10
+        },
+        {
+            "display_name": "Cook Eggs",
+            "action": "cook",
+            "instruction": "Cook for 2 minutes until the bottom begins to set",
+            "duration": 120
+        },
+        {
+            "display_name": "Add Cheese and Parsley",
+            "action": "sprinkle",
+            "instruction": "Sprinkle 30g of grated cheese and 1 tablespoon of chopped parsley over the eggs",
+            "duration": 10
+        },
+        {
+            "display_name": "Fold Omelette",
+            "action": "fold",
+            "instruction": "Fold the omelette in half",
+            "duration": 10
+        },
+        {
+            "display_name": "Cook Until Cheese Melts",
+            "action": "cook",
+            "instruction": "Cook for another minute until the cheese melts",
+            "duration": 60
+        },
+        {
+            "display_name": "Slide Onto Plate",
+            "action": "slide",
+            "instruction": "Slide the omelette onto a plate",
+            "duration": 10
+        },
+        {
+            "display_name": "Serve",
+            "action": "serve",
+            "instruction": "Serve the omelette",
+            "duration": 5
+        }
+    ]
+}

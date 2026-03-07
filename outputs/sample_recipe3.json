@@ -1,0 +1,143 @@
+{
+    "recipe": "sample_recipe3",
+    "ingredients": [
+        {
+            "ingredient": "flour",
+            "amount": 1,
+            "unit": "cup"
+        },
+        {
+            "ingredient": "milk",
+            "amount": 1,
+            "unit": "cup"
+        },
+        {
+            "ingredient": "egg",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "sugar",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "baking powder",
+            "amount": 1,
+            "unit": "teaspoon"
+        },
+        {
+            "ingredient": "butter",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "salt",
+            "amount": 0,
+            "unit": "pinch"
+        }
+    ],
+    "tools": [
+        "bowl",
+        "whisk",
+        "frying pan"
+    ],
+    "steps": [
+        {
+            "display_name": "Gather flour",
+            "action": "Get flour from pantry",
+            "instruction": "Retrieve 1 cup of flour from the storage area",
+            "duration": 10
+        },
+        {
+            "display_name": "Gather sugar",
+            "action": "Get sugar from pantry",
+            "instruction": "Retrieve 1 tablespoon of sugar from the storage area",
+            "duration": 10
+        },
+        {
+            "display_name": "Gather baking powder",
+            "action": "Get baking powder from pantry",
+            "instruction": "Retrieve 1 teaspoon of baking powder from the storage area",
+            "duration": 10
+        },
+        {
+            "display_name": "Gather salt",
+            "action": "Get salt from pantry",
+            "instruction": "Retrieve a pinch of salt from the storage area",
+            "duration": 10
+        },
+        {
+            "display_name": "Combine dry ingredients",
+            "action": "Mix dry ingredients",
+            "instruction": "Combine flour, sugar, baking powder, and salt in a bowl",
+            "duration": 20
+        },
+        {
+            "display_name": "Gather milk",
+            "action": "Get milk from fridge",
+            "instruction": "Retrieve 1 cup of milk from the refrigerator",
+            "duration": 15
+        },
+        {
+            "display_name": "Gather egg",
+            "action": "Get egg from fridge",
+            "instruction": "Retrieve 1 egg from the refrigerator",
+            "duration": 15
+        },
+        {
+            "display_name": "Add milk and egg",
+            "action": "Add wet ingredients",
+            "instruction": "Add milk and egg to the bowl with dry ingredients",
+            "duration": 15
+        },
+        {
+            "display_name": "Whisk batter",
+            "action": "Whisk mixture",
+            "instruction": "Whisk the mixture until smooth",
+            "duration": 30
+        },
+        {
+            "display_name": "Gather butter",
+            "action": "Get butter from fridge",
+            "instruction": "Retrieve 1 tablespoon of butter from the refrigerator",
+            "duration": 15
+        },
+        {
+            "display_name": "Heat butter in pan",
+            "action": "Melt butter",
+            "instruction": "Place the butter in a frying pan over medium heat",
+            "duration": 30
+        },
+        {
+            "display_name": "Pour batter into pan",
+            "action": "Add batter to pan",
+            "instruction": "Pour some batter into the preheated pan",
+            "duration": 15
+        },
+        {
+            "display_name": "Cook pancake",
+            "action": "Cook first side",
+            "instruction": "Cook until bubbles appear on the surface",
+            "duration": 120
+        },
+        {
+            "display_name": "Flip pancake",
+            "action": "Flip",
+            "instruction": "Flip the pancake to cook the other side",
+            "duration": 10
+        },
+        {
+            "display_name": "Cook other side",
+            "action": "Cook second side",
+            "instruction": "Cook until the other side is golden",
+            "duration": 90
+        },
+        {
+            "display_name": "Serve warm",
+            "action": "Serve",
+            "instruction": "Serve the pancake warm",
+            "duration": 10
+        }
+    ]
+}

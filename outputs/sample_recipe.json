@@ -28,116 +28,75 @@
         "cutting board",
         "pot",
         "colander",
-        "bowl"
+        "bowl",
+        "spoon"
     ],
     "steps": [
         {
-            "display_name": "Fill a pot with water",
-            "action": "fill",
-            "instruction": "Fill a large pot with water from the sink",
-            "duration": 30
-        },
-        {
-            "display_name": "Add salt to the water",
-            "action": "add",
-            "instruction": "Add a pinch of salt to the water in the pot",
-            "duration": 10
-        },
-        {
-            "display_name": "Place the pot on the stove",
-            "action": "place",
-            "instruction": "Put the pot on the stovetop",
-            "duration": 15
-        },
-        {
-            "display_name": "Turn on the stove",
-            "action": "turn on",
-            "instruction": "Turn the knob to medium heat to boil the water. To adjust the heat, locate the stove knob and turn it to the medium heat setting. You will know it's on when you hear the burner ignite.",
-            "duration": 10
-        },
-        {
-            "display_name": "Wait for the water to boil",
-            "action": "wait",
-            "instruction": "Wait for the water to reach a rolling boil. You can check for a rolling boil by looking for big bubbles rising to the surface of the water.",
+            "display_name": "Boil Water",
+            "action": "boil",
+            "instruction": "Fill a large pot with salted water and bring to a boil",
             "duration": 300
         },
         {
-            "display_name": "Add spaghetti to the pot",
+            "display_name": "Add Spaghetti",
             "action": "add",
-            "instruction": "Carefully add 200g of spaghetti to the boiling water",
-            "duration": 15
+            "instruction": "Carefully add 200g spaghetti to the boiling water",
+            "duration": 10
         },
         {
-            "display_name": "Cook the spaghetti",
+            "display_name": "Cook Spaghetti",
             "action": "cook",
-            "instruction": "Let the spaghetti cook in the boiling water until al dente. To check if the spaghetti is al dente, bite into it - it should have a slight bite or use a timer according to the package instructions.",
+            "instruction": "Cook the spaghetti in boiling water until al dente. Check for doneness by biting into a piece of spaghetti; it should have a slight bite or chew to it.",
             "duration": 480
         },
         {
-            "display_name": "Drain the spaghetti",
+            "display_name": "Drain Spaghetti",
             "action": "drain",
-            "instruction": "Carefully pour the cooked spaghetti into a colander to drain the water",
+            "instruction": "Drain the cooked spaghetti in a colander",
             "duration": 30
         },
         {
-            "display_name": "Cut the pancetta into pieces",
-            "action": "cut",
-            "instruction": "Cut 100g of pancetta into small pieces",
-            "duration": 30
-        },
-        {
-            "display_name": "Heat a pan over medium heat",
+            "display_name": "Heat Pan",
             "action": "heat",
-            "instruction": "Place a pan over medium heat on the stovetop. To adjust the heat, locate the stove knob and turn it to the medium heat setting. You will know it's on when you hear the burner ignite.",
-            "duration": 15
+            "instruction": "Heat a large pan over medium heat",
+            "duration": 60
         },
         {
-            "display_name": "Add pancetta to the pan",
+            "display_name": "Add Pancetta",
             "action": "add",
-            "instruction": "Add the cut pancetta to the heated pan",
+            "instruction": "Add 100g pancetta to the heated pan",
             "duration": 10
         },
         {
-            "display_name": "Fry the pancetta",
+            "display_name": "Fry Pancetta",
             "action": "fry",
-            "instruction": "Let the pancetta fry in the pan until crispy and golden brown, stirring occasionally. This should take about 3-4 minutes.",
+            "instruction": "Fry the pancetta until crispy. Check for crispiness by looking for a golden-brown color and a crunchy texture.",
             "duration": 180
         },
         {
-            "display_name": "Crack the eggs into a bowl",
+            "display_name": "Crack Eggs",
             "action": "crack",
-            "instruction": "Gently crack 2 eggs into a bowl",
-            "duration": 15
-        },
-        {
-            "display_name": "Add parmesan to the bowl",
-            "action": "add",
-            "instruction": "Add 50g of parmesan cheese to the bowl with the eggs",
+            "instruction": "Gently tap 2 eggs on a flat surface and open them into a bowl, taking care not to get any shells into the bowl",
             "duration": 10
         },
         {
-            "display_name": "Mix the egg and parmesan mixture",
-            "action": "mix",
-            "instruction": "Whisk the eggs and parmesan together until well combined",
-            "duration": 30
-        },
-        {
-            "display_name": "Combine the spaghetti and pancetta",
-            "action": "combine",
-            "instruction": "Add the cooked spaghetti to the pan with the fried pancetta",
-            "duration": 20
-        },
-        {
-            "display_name": "Add the egg mixture to the spaghetti",
+            "display_name": "Add Parmesan",
             "action": "add",
-            "instruction": "Pour the egg and parmesan mixture over the spaghetti and pancetta",
-            "duration": 15
+            "instruction": "Add 50g parmesan to the bowl with eggs",
+            "duration": 10
         },
         {
-            "display_name": "Mix everything together",
+            "display_name": "Mix Egg Mixture",
             "action": "mix",
-            "instruction": "Toss everything together to combine",
+            "instruction": "Mix the eggs and parmesan together using a fork or whisk until well combined",
             "duration": 30
+        },
+        {
+            "display_name": "Combine Ingredients",
+            "action": "combine",
+            "instruction": "Combine the cooked spaghetti, fried pancetta, and egg mixture",
+            "duration": 60
         }
     ]
 }

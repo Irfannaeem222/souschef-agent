@@ -1,0 +1,137 @@
+{
+    "recipe": "sample_recipe7",
+    "ingredients": [
+        {
+            "ingredient": "cooked rice",
+            "amount": 2,
+            "unit": "cups"
+        },
+        {
+            "ingredient": "eggs",
+            "amount": 2,
+            "unit": ""
+        },
+        {
+            "ingredient": "carrot",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "peas",
+            "amount": 1,
+            "unit": "cup"
+        },
+        {
+            "ingredient": "soy sauce",
+            "amount": 2,
+            "unit": "tablespoons"
+        },
+        {
+            "ingredient": "vegetable oil",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "green onion",
+            "amount": 1,
+            "unit": ""
+        }
+    ],
+    "tools": [
+        "pan",
+        "knife",
+        "cutting board"
+    ],
+    "steps": [
+        {
+            "display_name": "Cook Rice",
+            "action": "cook",
+            "instruction": "Cook 2 cups of rice according to package instructions",
+            "duration": 1800
+        },
+        {
+            "display_name": "Prepare Carrot",
+            "action": "dice",
+            "instruction": "Dice the carrot into small pieces",
+            "duration": 30
+        },
+        {
+            "display_name": "Prepare Green Onion",
+            "action": "slice",
+            "instruction": "Slice the green onion into thin pieces",
+            "duration": 20
+        },
+        {
+            "display_name": "Prepare Peas",
+            "action": "thaw",
+            "instruction": "Thaw 1 cup of frozen peas according to package instructions",
+            "duration": 60
+        },
+        {
+            "display_name": "Heat Oil",
+            "action": "heat",
+            "instruction": "Heat 1 tablespoon of vegetable oil in a large pan over medium heat",
+            "duration": 60
+        },
+        {
+            "display_name": "Scramble Eggs",
+            "action": "scramble",
+            "instruction": "Scramble 2 eggs directly in the pan, whisking them together with a pinch of salt and pepper",
+            "duration": 60
+        },
+        {
+            "display_name": "Set Eggs Aside",
+            "action": "set aside",
+            "instruction": "Set the scrambled eggs aside",
+            "duration": 10
+        },
+        {
+            "display_name": "Add Carrot and Peas",
+            "action": "add",
+            "instruction": "Add diced carrot and 1 cup of thawed peas to the pan",
+            "duration": 20
+        },
+        {
+            "display_name": "Cook Carrot and Peas",
+            "action": "cook",
+            "instruction": "Cook the carrot and peas for 3 minutes, stirring occasionally",
+            "duration": 180
+        },
+        {
+            "display_name": "Add Cooked Rice",
+            "action": "add",
+            "instruction": "Add 2 cups of cooked rice to the pan",
+            "duration": 20
+        },
+        {
+            "display_name": "Stir Rice",
+            "action": "stir",
+            "instruction": "Stir the rice well to combine with carrot and peas",
+            "duration": 30
+        },
+        {
+            "display_name": "Add Soy Sauce and Eggs",
+            "action": "add",
+            "instruction": "Add 2 tablespoons of light soy sauce and the scrambled eggs to the pan",
+            "duration": 20
+        },
+        {
+            "display_name": "Cook for 2 Minutes",
+            "action": "cook",
+            "instruction": "Cook for another 2 minutes, stirring constantly",
+            "duration": 120
+        },
+        {
+            "display_name": "Top with Green Onion",
+            "action": "top",
+            "instruction": "Top the fried rice with sliced green onion",
+            "duration": 15
+        },
+        {
+            "display_name": "Serve",
+            "action": "serve",
+            "instruction": "Serve the fried rice hot",
+            "duration": 10
+        }
+    ]
+}
