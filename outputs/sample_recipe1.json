@@ -1,0 +1,135 @@
+{
+    "recipe": "sample_recipe1",
+    "ingredients": [
+        {
+            "ingredient": "Broccoli",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "Carrot",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "Red bell pepper",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "Zucchini",
+            "amount": 1,
+            "unit": ""
+        },
+        {
+            "ingredient": "Soy sauce",
+            "amount": 2,
+            "unit": "tablespoons"
+        },
+        {
+            "ingredient": "Sesame oil",
+            "amount": 1,
+            "unit": "tablespoon"
+        },
+        {
+            "ingredient": "Garlic",
+            "amount": 1,
+            "unit": "clove"
+        },
+        {
+            "ingredient": "Ginger",
+            "amount": 1,
+            "unit": "teaspoon"
+        },
+        {
+            "ingredient": "Cooked rice",
+            "amount": 0,
+            "unit": ""
+        }
+    ],
+    "tools": [
+        "knife",
+        "cutting board",
+        "wok"
+    ],
+    "steps": [
+        {
+            "display_name": "Cut Broccoli",
+            "action": "cut",
+            "instruction": "Cut the broccoli into small pieces",
+            "duration": 30
+        },
+        {
+            "display_name": "Cut Carrot",
+            "action": "cut",
+            "instruction": "Cut the carrot into small pieces",
+            "duration": 30
+        },
+        {
+            "display_name": "Cut Bell Pepper",
+            "action": "cut",
+            "instruction": "Cut the bell pepper into small pieces",
+            "duration": 30
+        },
+        {
+            "display_name": "Cut Zucchini",
+            "action": "cut",
+            "instruction": "Cut the zucchini into small pieces",
+            "duration": 30
+        },
+        {
+            "display_name": "Heat Sesame Oil",
+            "action": "heat",
+            "instruction": "Heat sesame oil in a wok over medium-high heat",
+            "duration": 60
+        },
+        {
+            "display_name": "Add Garlic",
+            "action": "add",
+            "instruction": "Add garlic to the wok",
+            "duration": 10
+        },
+        {
+            "display_name": "Add Ginger",
+            "action": "add",
+            "instruction": "Add ginger to the wok",
+            "duration": 10
+        },
+        {
+            "display_name": "Cook Garlic and Ginger",
+            "action": "cook",
+            "instruction": "Cook garlic and ginger for 30 seconds",
+            "duration": 30
+        },
+        {
+            "display_name": "Add Vegetables",
+            "action": "add",
+            "instruction": "Add all vegetables to the wok",
+            "duration": 20
+        },
+        {
+            "display_name": "Stir-Fry Vegetables",
+            "action": "stir-fry",
+            "instruction": "Stir-fry the vegetables for 5 minutes",
+            "duration": 300
+        },
+        {
+            "display_name": "Add Soy Sauce",
+            "action": "pour",
+            "instruction": "Pour in soy sauce",
+            "duration": 10
+        },
+        {
+            "display_name": "Stir Soy Sauce",
+            "action": "stir",
+            "instruction": "Stir well to combine soy sauce",
+            "duration": 20
+        },
+        {
+            "display_name": "Serve",
+            "action": "serve",
+            "instruction": "Serve the vegetables over cooked rice",
+            "duration": 30
+        }
+    ]
+}
