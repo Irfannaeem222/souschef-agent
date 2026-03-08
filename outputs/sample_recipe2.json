@@ -113,16 +113,10 @@
             "duration": 60
         },
         {
-            "display_name": "Season with Salt",
+            "display_name": "Season Soup",
             "action": "season",
-            "instruction": "Season the soup with salt",
-            "duration": 10
-        },
-        {
-            "display_name": "Season with Pepper",
-            "action": "season",
-            "instruction": "Season the soup with pepper",
-            "duration": 10
+            "instruction": "Season the soup with salt and pepper",
+            "duration": 15
         }
     ]
 }

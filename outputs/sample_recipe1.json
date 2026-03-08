@@ -66,9 +66,9 @@
             "duration": 30
         },
         {
-            "display_name": "Cut Bell Pepper",
+            "display_name": "Cut Red Bell Pepper",
             "action": "cut",
-            "instruction": "Cut the bell pepper into small pieces",
+            "instruction": "Cut the red bell pepper into small pieces",
             "duration": 30
         },
         {
@@ -81,7 +81,7 @@
             "display_name": "Heat Sesame Oil",
             "action": "heat",
             "instruction": "Heat sesame oil in a wok over medium-high heat",
-            "duration": 60
+            "duration": 30
         },
         {
             "display_name": "Add Garlic",
@@ -110,17 +110,17 @@
         {
             "display_name": "Stir-Fry Vegetables",
             "action": "stir-fry",
-            "instruction": "Stir-fry the vegetables for 5 minutes",
+            "instruction": "Stir-fry all vegetables for 5 minutes",
             "duration": 300
         },
         {
-            "display_name": "Add Soy Sauce",
+            "display_name": "Pour Soy Sauce",
             "action": "pour",
             "instruction": "Pour in soy sauce",
             "duration": 10
         },
         {
-            "display_name": "Stir Soy Sauce",
+            "display_name": "Stir Well",
             "action": "stir",
             "instruction": "Stir well to combine",
             "duration": 20
